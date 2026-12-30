@@ -1,6 +1,13 @@
 cookbook-rb-syslog2kafka CHANGELOG
 ===============
 
+## 0.0.5
+
+  - Miguel Negrón
+    - [d890f85] Merge pull request #7 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [d8ed8c4] Update the pinned actions to their Node 24 versions
+
 ## 0.0.4
 
   - Miguel Negrón
