@@ -1,6 +1,13 @@
 cookbook-rb-syslog2kafka CHANGELOG
 ===============
 
+## 0.0.4
+
+  - Miguel Negrón
+    - [818b93a] Merge pull request #3 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [992b47b] Pin the CI tools and restrict the workflow token
+
 ## 0.0.3
 
   - Miguel Negrón
